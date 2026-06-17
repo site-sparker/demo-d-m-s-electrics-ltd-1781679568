@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>D M S Electrics Ltd | Premium Electrical Services</title>
+    <style>
+        :root {
+            --gold: #C5A059;
+            --dark: #0A0A0A;
+            --glass: rgba(255, 255, 255, 0.05);
+            --text: #E0E0E0;
+            --white: #FFFFFF;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', -apple-system, sans-serif; }
+        body { background-color: var(--dark); color: var(--text); line-height: 1.6; overflow-x: hidden; }
+
+        /* Demo Elements */
+        #demo-banner { background: var(--gold); color: var(--dark); text-align: center; padding: 8px; font-weight: bold; position: sticky; top: 0; z-index: 1000; font-size: 0.8rem; }
+        .watermark { position: fixed; bottom: 20px; right: 20px; background: var(--glass); padding: 10px 20px; border-radius: 50px; border: 1px solid var(--gold); z-index: 1000; }
+        .bg-watermark { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-45deg); font-size: 8rem; color: rgba(255,255,255,0.02); pointer-events: none; z-index: 0; white-space: nowrap; }
+
+        section { padding: 80px 20px; max-width: 1200px; margin: auto; position: relative; z-index: 1; }
+        
+        /* Hero */
+        .hero { height: 90vh; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; background: radial-gradient(circle at center, #1a1a1a 0%, #0a0a0a 100%); }
+        h1 { font-size: clamp(2.5rem, 8vw, 5rem); margin-bottom: 20px; letter-spacing: -2px; }
+        .cta-btn { background: var(--gold); color: var(--dark); padding: 15px 40px; border: none; border-radius: 5px; font-weight: bold; cursor: pointer; transition: 0.3s; font-size: 1.1rem; }
+        .cta-btn:hover { transform: translateY(-5px); box-shadow: 0 10px 20px rgba(197, 160, 89, 0.3); }
+
+        /* Trust Bar */
+        .trust-bar { display: flex; justify-content: center; gap: 40px; padding: 20px; background: var(--glass); backdrop-filter: blur(10px); border-radius: 20px; margin-top: -50px; }
+
+        /* Features */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; margin-top: 40px; }
+        .card { padding: 40px; background: var(--glass); border: 1px solid rgba(255,255,255,0.1); border-radius: 15px; transition: 0.3s; }
+        .card:hover { border-color: var(--gold); }
+
+        /* Forms */
+        input, textarea { width: 100%; padding: 15px; margin: 10px 0; background: var(--glass); border: 1px solid #333; color: white; border-radius: 8px; }
+        
+        .footer { text-align: center; padding: 50px; border-top: 1px solid #333; font-size: 0.9rem; }
+        .inactive-note { color: var(--gold); font-size: 0.8rem; margin-top: 5px; }
+    </style>
+</head>
+<body>
+
+    <div id="demo-banner">DEMO WEBSITE CREATED BY SITE SPARKER</div>
+    <div class="bg-watermark">SITE SPARKER DEMO</div>
+    <div class="watermark">Preview Only</div>
+
+    <header class="hero">
+        <h1>Precision Electrical Excellence</h1>
+        <p>Expert electrical installations and repairs for the discerning homeowner in Four Marks & Beyond.</p>
+        <br>
+        <button class="cta-btn" onclick="alert('Demo Website - Contact Hector Ulph to activate.')">Get Your Free Quote</button>
+    </header>
+
+    <div class="trust-bar">
+        <span>⭐ 5.0 Rating (13 Reviews)</span>
+        <span>✓ Fully Certified</span>
+        <span>✓ Professional & Punctual</span>
+    </div>
+
+    <section id="why-us">
+        <h2>Why Choose D M S Electrics</h2>
+        <div class="grid">
+            <div class="card"><h3>⚡ Reliable</h3><p>We show up when we say we will. Period.</p></div>
+            <div class="card"><h3>💎 Quality</h3><p>Premium craftsmanship that lasts for generations.</p></div>
+            <div class="card"><h3>🛡️ Safety</h3><p>Rigorous adherence to UK safety standards.</p></div>
+            <div class="card"><h3>🤝 Friendly</h3><p>Clean, courteous service that respects your home.</p></div>
+        </div>
+    </section>
+
+    <section id="services">
+        <h2>Services</h2>
+        <div class="grid">
+            <div class="card"><h3>Full Rewires</h3><p>Comprehensive safety upgrades for older properties.</p></div>
+            <div class="card"><h3>Lighting Design</h3><p>Modern LED and architectural lighting solutions.</p></div>
+            <div class="card"><h3>Smart Home</h3><p>Integration of automated systems for comfort.</p></div>
+            <div class="card"><h3>Fault Finding</h3><p>Rapid diagnostics and professional repairs.</p></div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Request Your Consultation</h2>
+        <form onsubmit="return false">
+            <input type="text" placeholder="Name">
+            <input type="email" placeholder="Email">
+            <textarea placeholder="Tell us about your project..."></textarea>
+            <button class="cta-btn" onclick="alert('Demo Website - Contact Hector Ulph to activate.')">Send Inquiry</button>
+            <p class="inactive-note">This demo version is not active.</p>
+        </form>
+        <div style="margin-top: 40px;">
+            <p>21 Fairfield Grn, Four Marks, Alton GU34 5BL</p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© 2023 D M S Electrics Ltd. All rights reserved.</p>
+        <p>Website preview created by Site Sparker. Contact us to activate.</p>
+    </footer>
+
+    <script>
+        // Simple JS for interaction simulation
+        document.querySelectorAll('button').forEach(btn => {
+            btn.addEventListener('click', () => {
+                // All buttons trigger demo notice
+            });
+        });
+    </script>
+</body>
+</html>
